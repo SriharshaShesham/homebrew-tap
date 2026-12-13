@@ -1,8 +1,25 @@
-# Homebrew tap for Pixlok
+# Homebrew tap
 
-[Pixlok](https://github.com/SriharshaShesham/Pixlok) is a fast, native image viewer for macOS.
+| App | What it is | Install |
+| --- | --- | --- |
+| [Pixlok](https://github.com/SriharshaShesham/Pixlok) | A fast, native image viewer for macOS | `brew install --cask SriharshaShesham/tap/pixlok` |
+| [Macandroid](https://github.com/SriharshaShesham/Macandroid) | Links an Android phone to the Mac: notifications, messages, calls, photos, files and the phone screen | `brew install --cask SriharshaShesham/tap/macandroid` |
 
-## Install
+Both apps are free and not notarized by Apple. Each cask removes the macOS quarantine flag
+after installing, so the app opens without the "could not verify" prompt.
+
+## Macandroid
+
+```sh
+brew install --cask SriharshaShesham/tap/macandroid
+```
+
+Macandroid updates itself, so `brew upgrade` leaves it alone unless you add `--greedy`. The
+phone side is an APK on the [release page](https://github.com/SriharshaShesham/Macandroid/releases/latest).
+For the phone screen without prompts, apps and the camera, also install `scrcpy` and
+`android-platform-tools`.
+
+## Pixlok
 
 ```sh
 brew install --cask SriharshaShesham/tap/pixlok
