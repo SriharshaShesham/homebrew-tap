@@ -1,6 +1,6 @@
 cask "mcanlink" do
-  version "1.0.2"
-  sha256 "d6e74676e96fd12831e9a2ab570373a538cf86772dd267ddfad940f9fa230676"
+  version "1.0.3"
+  sha256 "fcc0c09ef388f9d2512d939fdd027c170c843b2ac45c47cd3412ebc59fc6f6ef"
 
   url "https://github.com/SriharshaShesham/McAnLink/releases/download/v#{version}/McAnLink-#{version}-macOS.zip"
   name "McAnLink"
