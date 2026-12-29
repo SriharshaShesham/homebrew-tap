@@ -1,6 +1,6 @@
 cask "pixlok" do
-  version "1.3.0"
-  sha256 "6f4b1c2b1e4cd12f13dc0f03d07ca67be2961bbc309184fbb3d4f018eb64e1b7"
+  version "1.4.0"
+  sha256 "6181dea601a2421013599d7ceb18afbed12951a72d4a06ab967843b745b01003"
 
   url "https://github.com/SriharshaShesham/Pixlok/releases/download/v#{version}/Pixlok-#{version}.zip"
   name "Pixlok"
